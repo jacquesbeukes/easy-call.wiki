@@ -1,2 +1,2 @@
-[[Home|Home]]
-[[Page2|Page2]]
++ [[Home|Home]]
++ [[Page2|Page2]]
